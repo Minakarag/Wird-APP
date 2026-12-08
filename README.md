@@ -64,14 +64,7 @@ simplicity, and respect for Islamic traditions.
 
 ## Project Status
 
-Currently in development.
-
-## Developer
-
-**Mina Karagoz**
-
-Software Engineering Graduate  
-Pennsylvania State University
+Currently in development. After Development this repo will be removed.
 
 ## Source Code
 
